@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="信号复习" />
+    <meta name="theme-color" content="#103346" />
+    <link rel="apple-touch-icon" href="./icon.png" />
+    <link rel="icon" href="./icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./vendor/katex.min.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>信号复习 · 信号处理与系统分析</title>
+  </head>
+  <body>
+    <aside id="side"></aside>
+    <main>
+      <header>
+        <button id="menu" onclick="document.body.classList.toggle('open')">目录</button
+        ><span id="status"></span><a href="#home">复习计划</a><a href="#review">错题本</a
+        ><a href="#favorites" id="starlink">我的收藏</a>
+      </header>
+      <small id="starwarning" role="status"></small>
+      <article id="app"></article>
+    </main>
+    <script src="./vendor/katex.min.js"></script>
+    <script src="./course.js"></script>
+    <script src="./study.js"></script>
+    <script src="./standalone.js"></script>
+  </body>
+</html>

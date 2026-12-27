@@ -1,0 +1,16 @@
+{
+  "name": "信号与系统复习",
+  "short_name": "信号复习",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#103346",
+  "background_color": "#f2f5f6",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
